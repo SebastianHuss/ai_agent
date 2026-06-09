@@ -11,7 +11,7 @@ def get_file_content(working_directory: str, file_path: str) -> str:
         if valid_target_dir == False:
             return f'Error: Cannot read "{file_path}" as it is outside the permitted working directory'
         if os.path.isfile(target_file) == False:
-            f'Error: File not found or is not a regular file: "{file_path}"'
+            return f'Error: File not found or is not a regular file: "{file_path}"'
         
         
         with open(target_file, "r") as open_file:
